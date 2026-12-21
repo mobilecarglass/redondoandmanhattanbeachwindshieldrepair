@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-SITEMAP: http://redondoandmanhattanbeachwindshieldrepair.com/sitemap.xml
+
+Sitemap: https://redondoandmanhattanbeachwindshieldrepair.com/sitemap.xml
